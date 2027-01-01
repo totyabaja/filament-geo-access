@@ -1,0 +1,45 @@
+{
+    "name": "totyadev/filament-geo-access",
+    "description": "Filament 4 & 5 plugin: choose which European countries may access your Laravel application. Works on plain shared hosting (no cron, no shell, no database table, no PHP extension needed).",
+    "keywords": [
+        "filament",
+        "filament-plugin",
+        "laravel",
+        "geoip",
+        "geo-blocking",
+        "country",
+        "europe"
+    ],
+    "homepage": "https://github.com/totyabaja/filament-geo-access",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "totyadev",
+            "homepage": "https://github.com/totyabaja"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/totyabaja/filament-geo-access/issues",
+        "source": "https://github.com/totyabaja/filament-geo-access"
+    },
+    "require": {
+        "php": "^8.2",
+        "filament/filament": "^4.0|^5.0",
+        "maxmind-db/reader": "^1.11"
+    },
+    "autoload": {
+        "psr-4": {
+            "Totyadev\\FilamentGeoAccess\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Totyadev\\FilamentGeoAccess\\GeoAccessServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
